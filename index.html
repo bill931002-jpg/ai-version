@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>AI 優化版 To Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>紹詠的待辦事項</h1>
+    <p>輸入今天要完成的事情，完成後可以打勾或刪除。</p>
+
+    <div class="input-box">
+      <input type="text" id="todoInput" placeholder="例如：完成程式作業">
+      <button onclick="addTodo()">新增</button>
+    </div>
+
+    <ul id="todoList"></ul>
+
+    <div class="footer">
+      <span id="count">目前共有 0 個待辦事項</span>
+      <button onclick="clearAll()">全部清除</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
